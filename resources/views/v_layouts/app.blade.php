@@ -190,7 +190,7 @@
                     <div id="home-slick">
                         <!-- banner -->
                         <div class="banner banner-1">
-                            <img src="{{ asset('frontend/banner/banner01.jpg') }}" alt="">
+                            <img src="{{ asset('frontend/banner/banner01.jpg.jpeg') }}" alt="">
                             <div class="banner-caption text-center">
                                 <h1>Jajanan Tradisional</h1>
                                 <h3 class="font-weak" style="color: 30323a;">Khas Makanan Indonesia</h3>
@@ -201,7 +201,7 @@
 
                         <!-- banner -->
                         <div class="banner banner-1">
-                            <img src="{{ asset('frontend/banner/banner02.jpg') }}" alt="">
+                            <img src="{{ asset('frontend/banner/banner02.jpg.jpeg') }}" alt="">
                             <div class="banner-caption">
                                 <h1 class="primary-color">Khas Makanan Indonesia<br><span
                                         class="white-color font-weak">Jajanan Tradisional</span></h1>
@@ -212,7 +212,7 @@
 
                         <!-- banner -->
                         <div class="banner banner-1">
-                            <img src="{{ asset('frontend/banner/banner03.jpg') }}" alt="">
+                            <img src="{{ asset('frontend/banner/banner03.jpg.jpeg') }}" alt="">
                             <div class="banner-caption">
                                 <h1 style="color: f8694a;">Khas Makanan <span>Indonesia</span></h1>
                                 <button class="primary-btn">Pesan Sekarang</button>

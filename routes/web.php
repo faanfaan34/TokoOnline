@@ -24,6 +24,9 @@ Route::post('backend/laporan/cetakuser', [UserController::class, 'cetakUser'])->
 Route::resource('backend/kategori', KategoriController::class, ['as' => 'backend'])->middleware('auth');
 // Route untuk Produk
 Route::resource('backend/produk', ProdukController::class, ['as' => 'backend'])->middleware('auth');
+Route::get('/produk/detail/{id}', [ProdukController::class, 'detail'])->name('produk.detail');
+Route::get('/produk/kategori/{id}', [ProdukController::class, 'produkKategori'])->name('produk.kategori');
+Route::get('/produk/all', [ProdukController::class, 'produkAll'])->name('produk.all');
 // Route untuk menambahkan foto
 Route::post('foto-produk/store', [ProdukController::class, 'storeFoto'])->name('backend.foto_produk.store')->middleware('auth');
 // Route untuk menghapus foto
@@ -33,9 +36,8 @@ Route::get('backend/laporan/formproduk', [ProdukController::class, 'formProduk']
 Route::post('backend/laporan/cetakproduk', [ProdukController::class, 'cetakProduk'])->name('backend.laporan.cetakproduk')->middleware('auth');
 // Frontend
 Route::get('/beranda', [BerandaController::class, 'index'])->name('beranda');
-
-//API Google 
-Route::get('/auth/google', [CustomerController::class, 'redirect'])->name('auth.redirect'); 
-Route::get('/auth/google/callback', [CustomerController::class, 'callback'])->name('auth.callback'); 
-// Logout 
+//API Google
+Route::get('/auth/redirect', [CustomerController::class, 'redirect'])->name('auth.redirect');
+Route::get('/auth/google/callback', [CustomerController::class, 'callback'])->name('auth.callback');
+// Logout
 Route::post('/logout', [CustomerController::class, 'logout'])->name('logout');
