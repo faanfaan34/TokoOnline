@@ -23,8 +23,8 @@ class DatabaseSeeder extends Seeder
             'password'=>bcrypt('admin123'),
         ]);
         User::create([
-            'nama'=>'Rifaannurrohman',
-            'email'=>'rifaannurrohman@gmail.com',
+            'nama'=>'Rifaan Nur Rohman',
+            'email'=>'faanfaan34@gmail.com',
             'role'=>'0',
             'status'=>1,
             'hp'=>'081282476827',

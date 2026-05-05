@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('alamat')->nullable();
             $table->string('pos')->nullable();
             $table->timestamps();
-            $table->foreign('user_id')->references('id')->on('user')->onDelete('casade');
+            $table->foreign('user_id')->references('id')->on('user')->onDelete('cascade');
         });
     }
 
